@@ -50,7 +50,7 @@ tags VARCHAR(250) null
 | rating_security     | FLOAT | YES  |     | NULL    |                |
 | rating_cleanliness  | FLOAT | YES  |     | NULL    |                |
 | rating_total        | FLOAT | NO   |     | NULL    |                |
-| security_comment    | TEXT  | TEXT |     | TEXT    |                |
-| cleanliness_comment | TEXT  | TEXT |     | TEXT    |                |
-| total_comment       | TEXT  | TEXT |     | TEXT    |                |
+| security_comment    | TEXT  | TEXT |     | NULL    |                |
+| cleanliness_comment | TEXT  | TEXT |     | NULL    |                |
+| total_comment       | TEXT  | TEXT |     | NULL    |                |
 | author_id           | INT   | NO   |     | NULL    |                |
