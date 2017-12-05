@@ -40,3 +40,16 @@ language VARCHAR(20) not null,
 tags VARCHAR(250) null
 );
 ```
+
+## Table reviews
+| Field               | Type  | Null | Key | Default | Extra          |
+|---------------------|-------|------|-----|---------|----------------|
+| id                  | INT   | NO   | PRI | NULL    | auto_increment |
+| snippet_id          | INT   | NO   |     | NULL    |                |
+| rating_security     | FLOAT | YES  |     | NULL    |                |
+| rating_cleanliness  | FLOAT | YES  |     | NULL    |                |
+| rating_total        | FLOAT | NO   |     | NULL    |                |
+| security_comment    | TEXT  | TEXT |     | TEXT    |                |
+| cleanliness_comment | TEXT  | TEXT |     | TEXT    |                |
+| total_comment       | TEXT  | TEXT |     | TEXT    |                |
+| author_id           | INT   | NO   |     | NULL    |                |
