@@ -26,6 +26,7 @@ lastlogin VARCHAR(10) null
 | Field       | Type         | Null | Key | Default | Extra          |
 |-------------|--------------|------|-----|---------|----------------|
 | id          | int(11)      | NO   | PRI | NULL    | auto_increment |
+| author_id   | int(11)      | NO   |     | NULL    |                |
 | title       | varchar(150) | NO   |     | NULL    |                |
 | description | varchar(250) | YES  |     | NULL    |                |
 | language    | varchar(10)  | NO   |     | NULL    |                |
