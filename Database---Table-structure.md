@@ -50,7 +50,21 @@ tags VARCHAR(250) null
 | rating_security     | FLOAT | YES  |     | NULL    |                |
 | rating_cleanliness  | FLOAT | YES  |     | NULL    |                |
 | rating_total        | FLOAT | NO   |     | NULL    |                |
-| security_comment    | TEXT  | TEXT |     | NULL    |                |
-| cleanliness_comment | TEXT  | TEXT |     | NULL    |                |
-| total_comment       | TEXT  | TEXT |     | NULL    |                |
+| security_comment    | TEXT  | YES  |     | NULL    |                |
+| cleanliness_comment | TEXT  | YES  |     | NULL    |                |
+| total_comment       | TEXT  | NO   |     | NULL    |                |
 | author_id           | INT   | NO   |     | NULL    |                |
+
+```sql
+CREATE TABLE users (
+`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+snippet_id INT NOT NULL,
+rating_security FLOAT null,
+rating_cleanliness FLOAT null,
+rating_total FLOAT null,
+security_comment TEXT null,
+cleanliness_comment TEXT null,
+total_comment TEXT NOT NULL,
+author_id INT NOT NULL
+);
+```
