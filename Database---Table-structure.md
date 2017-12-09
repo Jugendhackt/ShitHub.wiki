@@ -7,6 +7,7 @@
 | pwhash    | varchar(255) | YES  |     | NULL    |                |
 | email     | varchar(255) | NO   |     | NULL    |                |
 | lastlogin | varchar(10)  | YES  |     | NULL    |                |
+| state     | varchar(12)  | YES  |     | unresponded    |         |
 
 
 SQL-Syntax for creation: 
@@ -17,7 +18,8 @@ CREATE TABLE users (
 uname VARCHAR(45) null,
 pwhash VARCHAR(255) null,
 email VARCHAR(255) not null,
-lastlogin VARCHAR(10) null
+lastlogin VARCHAR(10) null,
+state VARCHAR(12) 'unresponded'
 );
 ```
 
