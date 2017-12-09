@@ -56,7 +56,7 @@ tags VARCHAR(250) null
 | author_id           | INT   | NO   |     | NULL    |                |
 
 ```sql
-CREATE TABLE users (
+CREATE TABLE reviews (
 `id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
 snippet_id INT NOT NULL,
 rating_security FLOAT null,
