@@ -1,0 +1,1 @@
+© ShitHub 2017-2018. Unless otherwise stated: Attribution 4.0 International
