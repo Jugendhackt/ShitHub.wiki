@@ -1,70 +1,55 @@
 ## Table users
 
-| Field     | Type         | Null | Key | Default | Extra          |
-|-----------|--------------|------|-----|---------|----------------|
-| id        | int(11)      | NO   | PRI | NULL    | auto_increment |
-| uname     | varchar(45)  | YES  |     | NULL    |                |
-| pwhash    | varchar(255) | YES  |     | NULL    |                |
-| email     | varchar(255) | NO   |     | NULL    |                |
-| lastlogin | varchar(10)  | YES  |     | NULL    |                |
-
-
-SQL-Syntax for creation: 
-
 ```sql
-CREATE TABLE users (
-`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-uname VARCHAR(45) null,
-pwhash VARCHAR(255) null,
-email VARCHAR(255) not null,
-lastlogin VARCHAR(10) null
-);
+CREATE TABLE users
+(
+  id        INT AUTO_INCREMENT
+    PRIMARY KEY,
+  uname     VARCHAR(45)  NULL,
+  pwhash    VARCHAR(255) NULL,
+  email     VARCHAR(255) NOT NULL,
+  lastlogin VARCHAR(10)  NULL,
+  pwchange  VARCHAR(10)  NULL
+)
+  ENGINE = InnoDB;
+
 ```
 
 ## Table snippets
 
-| Field       | Type         | Null | Key | Default | Extra          |
-|-------------|--------------|------|-----|---------|----------------|
-| id          | int(11)      | NO   | PRI | NULL    | auto_increment |
-| author_id   | int(11)      | NO   |     | NULL    |                |
-| title       | varchar(150) | NO   |     | NULL    |                |
-| description | varchar(250) | YES  |     | NULL    |                |
-| language    | varchar(10)  | NO   |     | NULL    |                |
-| tags        | varchar(250) | YES  |     | NULL    |                |
-
 ```sql
-CREATE TABLE snippets (
-`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-title VARCHAR(150) not null,
-description VARCHAR(250) null,
-language VARCHAR(20) not null,
-tags VARCHAR(250) null
-);
+CREATE TABLE snippets
+(
+  id          INT AUTO_INCREMENT
+    PRIMARY KEY,
+  title       VARCHAR(150) NOT NULL,
+  description VARCHAR(250) NULL,
+  language    VARCHAR(20)  NOT NULL,
+  tags        VARCHAR(250) NULL,
+  author_id   INT          NULL,
+  author_name VARCHAR(45)  NULL,
+  status      TINYINT      NULL,
+  date        VARCHAR(10)  NULL
+)
+  ENGINE = InnoDB;
+
 ```
 
 ## Table reviews
-| Field               | Type  | Null | Key | Default | Extra          |
-|---------------------|-------|------|-----|---------|----------------|
-| id                  | INT   | NO   | PRI | NULL    | auto_increment |
-| snippet_id          | INT   | NO   |     | NULL    |                |
-| rating_security     | FLOAT | YES  |     | NULL    |                |
-| rating_cleanliness  | FLOAT | YES  |     | NULL    |                |
-| rating_total        | FLOAT | NO   |     | NULL    |                |
-| security_comment    | TEXT  | YES  |     | NULL    |                |
-| cleanliness_comment | TEXT  | YES  |     | NULL    |                |
-| total_comment       | TEXT  | NO   |     | NULL    |                |
-| author_id           | INT   | NO   |     | NULL    |                |
 
 ```sql
-CREATE TABLE reviews (
-`id` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-snippet_id INT NOT NULL,
-rating_security FLOAT null,
-rating_cleanliness FLOAT null,
-rating_total FLOAT null,
-security_comment TEXT null,
-cleanliness_comment TEXT null,
-total_comment TEXT NOT NULL,
-author_id INT NOT NULL
-);
+CREATE TABLE reviews
+(
+  id                  INT AUTO_INCREMENT
+    PRIMARY KEY,
+  snippet_id          INT   NOT NULL,
+  rating_security     FLOAT NULL,
+  rating_cleanliness  FLOAT NULL,
+  rating_total        FLOAT NULL,
+  security_comment    TEXT  NULL,
+  cleanliness_comment TEXT  NULL,
+  total_comment       TEXT  NOT NULL,
+  author_id           INT   NOT NULL
+)
+  ENGINE = InnoDB;
 ```
